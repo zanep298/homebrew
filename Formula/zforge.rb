@@ -1,22 +1,22 @@
 class Zforge < Formula
   desc "TDD-first AI development workflow CLI"
   homepage "https://github.com/zanep298/zforge"
-  version "1.5.1"
+  version "1.5.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/zanep298/zforge/releases/download/v#{version}/zforge-aarch64-apple-darwin.tar.gz"
-      sha256 "4b7994945187c273ee7d9eaff3f8796ec95314166c4b2a171776474d08c115ed"
+      sha256 "48c4d0a284682c421350afd3fa41b48590484c3836e70064a244230383c74840"
     else
       url "https://github.com/zanep298/zforge/releases/download/v#{version}/zforge-x86_64-apple-darwin.tar.gz"
-      sha256 "0795eec1d45a9b7b43c02fd0bb9475aa3dee4627d4b7ac14e809b9bf7bcee174"
+      sha256 "adf53035f0ffd562e74b7bd6af2566f3318af4bfc6b9f73fe56bbc6c46b04884"
     end
   end
 
   on_linux do
     url "https://github.com/zanep298/zforge/releases/download/v#{version}/zforge-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "2cc3fe3b0ec22f2aef728e2de41a46236b1e52b05e79235e33e97ef56a63219d"
+    sha256 "7ebfcf9de12b1c6b5fbc37270990438b719d2297257877c99e5303677d85f298"
   end
 
   def install
